@@ -7,7 +7,7 @@ From the repository root with Python 3.10+, install the plotting dependencies an
     python paper/reproduce.py
     python benchmark/setup_harness/test_replay.py
 
-Results go to paper/results. The build is offline and uses no credentials. The five PNGs in artwork are the approved manuscript layouts. Regenerated plots show the computed data. Typography and placement can differ from the edited layouts. The original scheduling release is revision 423461d. For new API selections see [the harness](../benchmark/setup_harness/README.md).
+Results go to paper/results. The build is offline and uses no credentials. The five PNGs in artwork are the approved manuscript layouts. Regenerated plots show the computed data. Typography and placement can differ from the edited layouts. The current reproduction release is revision 21a9e6a (the original scheduling release was 423461d). For new API selections see [the harness](../benchmark/setup_harness/README.md).
 
 ## Panel-by-panel provenance
 
